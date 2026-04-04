@@ -3,4 +3,10 @@ layout: home
 title: Home
 ---
 
-Hello! I'm Oscar Jones.
+Hello! I'm Oscar Jones. I'm six years old and I love making games.
+
+## Projects
+
+- **[The Force Awakens](https://the-force-awakens.replit.app/)** — A Star Wars battlefield game with 10 levels and 4 bosses *April 2026*
+- **[Ancient Egypt](https://ancient-egypt.replit.app)** — An Ancient Egypt adventure game *January 2026*
+- **[Alien Run](https://alien-run.replit.app/)** — My first ever game *June 2025*
