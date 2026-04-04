@@ -1,0 +1,48 @@
+# Site settings
+title: "Oscar Jones"
+description: "A little life, unfolding"
+baseurl: ""
+url: "https://oscaratjones.github.io"
+author: "Oscar Jones"
+
+# Build settings
+future: true
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+highlighter: rouge
+
+# Collections
+collections:
+  essays:
+    output: true
+    permalink: /essays/:path/
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+  - scope:
+      path: ""
+      type: "essays"
+    values:
+      layout: "post"
+
+# SEO settings
+social:
+  username: oscaratjones
+
+# Plugin settings
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+# Exclude files from processing
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
