@@ -7,6 +7,8 @@ description: "A 3D top-down Star Wars action game with 10 levels, 3 heroes, and 
 
 Hi, I'm Oscar, and I'm six years old. I made a game called The Force Awakens.
 
+![The Force Awakens]({{ '/assets/images/the-force-awakens.png' | relative_url }})
+
 The Force Awakens is a 3D top-down action game built with React Three Fiber, set across 10 escalating levels on a large sci-fi battlefield. See if you can complete all ten levels. I bet you can't!
 
 ## Heroes

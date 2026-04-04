@@ -7,6 +7,8 @@ description: "A first-person 3D exploration and stealth game set in ancient Egyp
 
 Ancient Egypt Undercover is a first-person 3D exploration and stealth game set in ancient Egypt.
 
+![Ancient Egypt Undercover]({{ '/assets/images/ancient-egypt.png' | relative_url }})
+
 ## The Story
 
 You are a time traveller who has landed in ancient Egypt. To avoid being caught, you must blend in — wear Egyptian clothing, speak the Egyptian language, and explore the world without raising suspicion.

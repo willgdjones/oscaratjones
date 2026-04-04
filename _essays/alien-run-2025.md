@@ -7,6 +7,8 @@ description: "A retro 80s arcade-style 2D space game — my first ever game"
 
 Alien Run is a retro 80s arcade-style 2D space game where you pilot an alien in a spaceship through a dangerous galaxy. This was my first ever game!
 
+![Alien Run]({{ '/assets/images/alien-run.png' | relative_url }})
+
 ## The Goal
 
 Collect as many stars as possible to rack up points and climb through increasingly difficult levels — but watch out for the astronaut who is always hunting you down.
