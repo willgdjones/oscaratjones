@@ -151,6 +151,18 @@ figcaption {
     font-style: italic;
 }
 
+/* Post content images */
+.post-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: block;
+    margin: 2rem auto;
+    max-height: 400px;
+    width: auto;
+}
+
 /* Code blocks */
 pre, code {
     font-family: Consolas, Monaco, 'Andale Mono', monospace;
