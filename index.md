@@ -3,7 +3,7 @@ layout: home
 title: Home
 ---
 
-Hello! I'm Oscar Jones. I'm six years old and I love making games.
+Hello! I'm Oscar Jones. I'm seven and a half years old and I love making games. My birthday is May 6, 2019.
 
 ## Projects
 
